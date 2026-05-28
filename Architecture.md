@@ -1,7 +1,7 @@
 **Architecture**
 
 Проект состоит из четырёх основных частей:
-
+```text
 Browser Client
       |
       | WebSocket
